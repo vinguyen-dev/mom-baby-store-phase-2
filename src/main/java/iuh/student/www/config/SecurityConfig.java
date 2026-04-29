@@ -1,8 +1,8 @@
 package iuh.student.www.config;
 
-import iuh.student.www.security.CustomLogoutHandler;
-import iuh.student.www.security.CustomUserDetailsService;
-import iuh.student.www.security.JwtAuthenticationFilter;
+import iuh.student.www.shared.security.CustomLogoutHandler;
+import iuh.student.www.shared.security.CustomUserDetailsService;
+import iuh.student.www.shared.security.JwtAuthenticationFilter;
 import lombok.RequiredArgsConstructor;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

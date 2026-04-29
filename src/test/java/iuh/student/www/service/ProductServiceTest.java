@@ -1,9 +1,10 @@
 package iuh.student.www.service;
 
-import iuh.student.www.entity.Category;
-import iuh.student.www.entity.Product;
-import iuh.student.www.repository.CategoryRepository;
-import iuh.student.www.repository.ProductRepository;
+import iuh.student.www.catalog.entity.Category;
+import iuh.student.www.catalog.entity.Product;
+import iuh.student.www.catalog.service.ProductService;
+import iuh.student.www.catalog.repository.CategoryRepository;
+import iuh.student.www.catalog.repository.ProductRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
@@ -18,7 +19,6 @@ import java.util.Optional;
 
 import static org.junit.jupiter.api.Assertions.*;
 import static org.mockito.ArgumentMatchers.any;
-import static org.mockito.ArgumentMatchers.anyLong;
 import static org.mockito.Mockito.*;
 
 /**
