@@ -1,7 +1,7 @@
 package iuh.student.www.config;
 
-import iuh.student.www.entity.User;
-import iuh.student.www.repository.UserRepository;
+import iuh.student.www.user.entity.User;
+import iuh.student.www.user.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.boot.CommandLineRunner;
