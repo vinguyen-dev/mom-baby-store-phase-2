@@ -1,8 +1,10 @@
 package iuh.student.www.service;
 
-import iuh.student.www.dto.RegisterDTO;
-import iuh.student.www.entity.User;
-import iuh.student.www.repository.UserRepository;
+import iuh.student.www.user.dto.RegisterDTO;
+import iuh.student.www.notification.service.EmailService;
+import iuh.student.www.user.entity.User;
+import iuh.student.www.user.repository.UserRepository;
+import iuh.student.www.user.service.UserService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
